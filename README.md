@@ -1,8 +1,8 @@
 ### Xeno Masong
 
-Senior full-stack engineer (React, TypeScript, Node.js, AWS) with 8 years of experience building web products for US and Japanese companies. Based in the Philippines, working remotely across APAC, US and EU hours.
+Senior full-stack engineer (React, TypeScript, Node.js, AWS) with 8 years of experience building web products for Japanese, EU and US companies. Based in the Philippines, working remotely across APAC, US and EU hours.
 
-- Three years as the largest code contributor on a US document-intelligence and deal-flow SaaS for venture capital and private equity firms
+- Three years as the largest code contributor on a French and US (New York) document-intelligence and deal-flow SaaS for venture capital and private equity firms
 - Earlier: onsite at IBM Japan for SMBC, backend work on the Rakuten Payments account, and back-end lead on client products at Enrise Global
 - I run my own production infrastructure on Proxmox, with Cloudflare Tunnel, Tailscale and off-site backups
 
