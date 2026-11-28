@@ -17,4 +17,4 @@ Senior full-stack engineer (React, TypeScript, Node.js, AWS) with 8 years of exp
 | [novum-news-aggregator](https://github.com/xxmasong/novum-news-aggregator) | Personalised news reader | React, Redux Toolkit, Laravel |
 | [odoo-hr-app](https://github.com/xxmasong/odoo-hr-app) | Odoo 18 addon that unifies HR modules under one app | Python, Odoo |
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/zenmasong) · xxmasong@gmail.com
+**Contact:** [LinkedIn](https://www.linkedin.com/in/zenmasong) · masongxeno@gmail.com · +63 960 301 1299
