@@ -1,20 +1,14 @@
-### Xeno Masong
+# Xeno Masong
 
-Senior full-stack engineer (React, TypeScript, Node.js, AWS) with 8 years of experience building web products for Japanese, EU and US companies. Based in the Philippines, working remotely across APAC, US and EU hours.
+I'm a senior full-stack engineer based in the Philippines. I have 8 years of experience building web products. These days I build LLM apps and agent tools, and I run my own infrastructure on Proxmox.
 
-- Three years as the largest code contributor on a French and US (New York) document-intelligence and deal-flow SaaS for venture capital and private equity firms
-- Earlier: onsite at IBM Japan for SMBC, backend work on the Rakuten Payments account, and back-end lead on client products at Enrise Global
-- I run my own production infrastructure on Proxmox, with Cloudflare Tunnel, Tailscale and off-site backups
+Previously: I worked onsite at IBM Japan for SMBC, built backend services on the Rakuten Payments account, and led back-end work at Enrise Global. For 3 years, I was the largest code contributor to a French and US deal-flow SaaS for venture capital firms.
 
-**Featured projects**
+## Pinned projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [termates](https://github.com/xxmasong/termates) | Browser workspace that runs several AI coding CLIs side by side, with agent messaging and hosted multi-user mode | React, TypeScript, GraphQL, WebSockets, Node.js |
-| [gas-inventory-app](https://github.com/xxmasong/gas-inventory-app) | Inventory management with role-based access, served from Google Apps Script with Google Sheets as the database | React, TypeScript, Vite, Tailwind |
-| [kyte-extension](https://github.com/xxmasong/kyte-extension) | Chrome extension that exports POS data by intercepting and replaying the web app's API calls | React, TypeScript, Manifest V3 |
-| [gauth](https://github.com/xxmasong/gauth) | Google account switcher that keeps n8n credentials in sync | Next.js, OAuth 2.0, Docker, GitHub Actions |
-| [novum-news-aggregator](https://github.com/xxmasong/novum-news-aggregator) | Personalised news reader | React, Redux Toolkit, Laravel |
-| [odoo-hr-app](https://github.com/xxmasong/odoo-hr-app) | Odoo 18 addon that unifies HR modules under one app | Python, Odoo |
+- [termates](https://github.com/xxmasong/termates) runs coding agents side by side in browser terminals and lets them message each other.
+- [novum-news-aggregator](https://github.com/xxmasong/novum-news-aggregator) builds a news feed from your country and the categories you follow.
+- [gas-inventory-app](https://github.com/xxmasong/gas-inventory-app) tracks stock in Google Sheets and controls who can edit counts, SKUs and users.
+- [gauth](https://github.com/xxmasong/gauth) switches the Google account used by n8n workflows.
 
-**Contact:** [LinkedIn](https://www.linkedin.com/in/zenmasong) · masongxeno@gmail.com · +63 960 301 1299
+Reach me on [LinkedIn](https://www.linkedin.com/in/zenmasong) or at [masongxeno@gmail.com](mailto:masongxeno@gmail.com).
