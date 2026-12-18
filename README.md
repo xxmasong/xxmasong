@@ -2,7 +2,7 @@
 
 I'm a senior full-stack engineer based in the Philippines. I have 8 years of experience building web products. These days I build LLM apps and agent tools, and I run my own infrastructure on Proxmox.
 
-Previously: I worked onsite at IBM Japan for SMBC, built backend services on the Rakuten Payments account, and led back-end work at Enrise Global. For 3 years, I was the largest code contributor to a French and US deal-flow SaaS for venture capital firms.
+For the last 3 years I was front-end lead, fully remote, at a New York startup that builds deal-flow tools for venture capital and private equity firms. I was the largest code contributor there. Before that I led back-end work on three Laravel products at Enrise Global and worked on payments and banking systems for large enterprise clients.
 
 ## Pinned projects
 
